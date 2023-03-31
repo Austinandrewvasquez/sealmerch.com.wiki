@@ -1,1 +1,1 @@
-If you have ways for me to make buttons on this please tell me how on and to do it on GitHub.dev thanks
+If you have ways for me to make buttons on this please tell me how and to do it on GitHub.dev thanks
